@@ -1,0 +1,4 @@
+com\adil\inventory\entity\Product.class
+com\adil\inventory\controller\AuthController.class
+com\adil\inventory\entity\OrderStatus.class
+com\adil\inventory\repository\ProductRepository.class
